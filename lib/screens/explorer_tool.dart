@@ -123,7 +123,10 @@ class _ExplorerToolState extends State<ExplorerTool> {
                           fontWeight: FontWeight.bold,
                         ),
                       ),
-                      const Text('HƯỚNG BẮC', style: TextStyle(color: Colors.grey)),
+                      const Text(
+                        'HƯỚNG BẮC',
+                        style: TextStyle(color: Colors.grey),
+                      ),
                       const SizedBox(height: 30),
                       Transform.rotate(
                         angle: -heading,

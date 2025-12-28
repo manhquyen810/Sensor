@@ -29,7 +29,9 @@ class _MotionTrackerState extends State<MotionTracker> {
   }
 
   void _onEvent(UserAccelerometerEvent event) {
-    final acceleration = sqrt(event.x * event.x + event.y * event.y + event.z * event.z);
+    final acceleration = sqrt(
+      event.x * event.x + event.y * event.y + event.z * event.z,
+    );
 
     final now = DateTime.now();
     final isShake = acceleration > _shakeThreshold;

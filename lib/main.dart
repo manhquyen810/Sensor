@@ -38,9 +38,9 @@ class HomeMenuPage extends StatelessWidget {
             title: const Text('20.4 - Motion Tracker (Shake Count)'),
             subtitle: const Text('UserAccelerometer + peak detection'),
             onTap: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const MotionTracker()),
-              );
+              Navigator.of(
+                context,
+              ).push(MaterialPageRoute(builder: (_) => const MotionTracker()));
             },
           ),
           const Divider(height: 1),
@@ -49,9 +49,9 @@ class HomeMenuPage extends StatelessWidget {
             title: const Text('20.5 - Explorer Tool (GPS + La bàn)'),
             subtitle: const Text('Geolocator + Magnetometer'),
             onTap: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const ExplorerTool()),
-              );
+              Navigator.of(
+                context,
+              ).push(MaterialPageRoute(builder: (_) => const ExplorerTool()));
             },
           ),
           const Divider(height: 1),
@@ -60,9 +60,9 @@ class HomeMenuPage extends StatelessWidget {
             title: const Text('20.6 - Light Meter (Lux)'),
             subtitle: const Text('Ambient light sensor'),
             onTap: () {
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const LightMeter()),
-              );
+              Navigator.of(
+                context,
+              ).push(MaterialPageRoute(builder: (_) => const LightMeter()));
             },
           ),
         ],
